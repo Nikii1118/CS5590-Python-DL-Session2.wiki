@@ -8,6 +8,11 @@ Python 2 vs Python 3
 5)	xrange() : In python 2 we use xrange() function to iterate. In Python 3, range(): Here, we use range() function to iterate.
 6)	Exception handling: In Python2 ,exception arguments can be enclosed in notations. Here, in Python3 exception arguments can be enclosed with parenthesis.
 	
+Screenshots of the images 
+ANSWER2.
+
+
+![answer1_classid_7code](https://user-images.githubusercontent.com/47010164/51805991-f0350e80-2239-11e9-9052-1f8b75b1fdba.PNG)
 
 
 
