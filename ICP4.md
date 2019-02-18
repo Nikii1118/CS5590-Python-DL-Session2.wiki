@@ -6,7 +6,7 @@ Evaluate the model on testing part
 **Solution 1:**
 Naive Bayes is one of the simplest supervised learning algorithm. It is a statistical classification technique. It is fast,accurate and reliable algorithm.
 
-## `**Loading the data into from Iris.csv**`
+# Loading the data into from Iris.csv
 ***
 
 ![capture1q1](https://user-images.githubusercontent.com/47010164/52963032-5bb75b00-3364-11e9-813f-5f6a4a478f33.PNG)
@@ -16,7 +16,7 @@ Naive Bayes is one of the simplest supervised learning algorithm. It is a statis
 
 ![output1](https://user-images.githubusercontent.com/47010164/52963060-6d006780-3364-11e9-9fcf-47d283a3733c.PNG)
 
-## Train, Testing and Evaluating the Naive bayes using GuassianNb.
+# Train, Testing and Evaluating the Naive bayes using GuassianNb.
 ***
 
 ![capture2q2](https://user-images.githubusercontent.com/47010164/52963041-640f9600-3364-11e9-8eb8-03ffec686c2e.PNG)
@@ -32,7 +32,7 @@ Q2. Implement linear SVMmethodusing scikit libraryUse the samedataset above.
 **Solution 2:**
 We use Linear SVM that is support Vector machine. 
 
-## **Using SVM we are training, testing and evaluating the data.**
+# Using SVM we are training, testing and evaluating the data.
 ***
 
 ![icp4_2](https://user-images.githubusercontent.com/47010164/52963072-78539300-3364-11e9-8bc9-7f61e6f8c532.PNG)
