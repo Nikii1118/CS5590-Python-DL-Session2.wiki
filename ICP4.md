@@ -4,6 +4,7 @@ Use iris dataset available in https://umkc.box.com/s/pm3cebmhxpnczi6h87k2lwwiwdv
 Evaluate the model on testing part
 
 Solution 1:
+Naive Bayes is one of the simplest supervised learning algorithm. It is a statistical classification technique. It is fast,accurate and reliable algorithm.
 
 CODE-1
 ![codeicp4_q1](https://user-images.githubusercontent.com/47010164/52922754-2588c580-32e9-11e9-9a5b-547b452973ae.PNG)
