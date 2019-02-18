@@ -20,3 +20,6 @@ Code-2
 
 Output:-
 ![output3](https://user-images.githubusercontent.com/47010164/52922767-418c6700-32e9-11e9-9722-02f1a6718938.PNG)
+
+Solution 3 is already implemented in solution 1 and solution 2 code. 
+
