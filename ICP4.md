@@ -46,5 +46,9 @@ We use Linear SVM that is support Vector machine.
 
 Q3. Compare the results and report accuracy, precision, F-measure and Recall
 Solution 3 is already implemented in solution 1 and solution 2 code. 
-Results:-
+# Results:- 
+Naive Bayes algorithm: The model is very accurate in calculating precision score of iris setosa and  versicolor that is Positive/All=1.0. For virginica it is low that is 0.9/14. But accuracy score is 0.97
+SVM: The model is very accurate in claculating the precision score of setosa and virginica that is Positive/ALL=1.0. For versicolor, it is very low. Accuracy score also differs with test size that is 0.96
+
+
 
