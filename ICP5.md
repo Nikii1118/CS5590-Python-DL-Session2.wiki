@@ -6,4 +6,8 @@
 
 STEP-1:
 Impoting the required libraries and Loading the data
+Showing the data using plot
+
+![icp5_1](https://user-images.githubusercontent.com/47010164/53281844-0200b900-36f5-11e9-8c8f-b8b3cb67f425.PNG)
+
 
