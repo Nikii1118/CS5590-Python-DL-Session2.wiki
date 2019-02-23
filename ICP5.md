@@ -10,6 +10,8 @@ Showing the data using plot
 
 ![icp5_1](https://user-images.githubusercontent.com/47010164/53281844-0200b900-36f5-11e9-8c8f-b8b3cb67f425.PNG)
 
+OUTPUT:-
+
 ![icp5_6](https://user-images.githubusercontent.com/47010164/53281845-088f3080-36f5-11e9-85c9-2a68e63f362f.PNG)
 
 ![icp5_2_1](https://user-images.githubusercontent.com/47010164/53281847-0d53e480-36f5-11e9-9826-0e7c3234fea4.PNG)
@@ -22,6 +24,8 @@ calculate the scholuitte score
 Showing the plot of final clusters in 4 different colours
 
 ![icp5_3](https://user-images.githubusercontent.com/47010164/53281851-1349c580-36f5-11e9-9094-13b1c1e7d941.PNG)
+
+OUTPUT:-
 
 ![icp5_7](https://user-images.githubusercontent.com/47010164/53281855-19d83d00-36f5-11e9-909f-b5551e7de1e4.PNG)
 
