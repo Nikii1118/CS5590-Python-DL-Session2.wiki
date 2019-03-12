@@ -25,7 +25,7 @@ The Dataset we used in completing the Lab Assignment was:
 > **Objective**
 
 The main Objective is to understand and learn the various Machine learning Algorithm and NLP concepts using scikit Learn:
-1. KNN Algorithm, SVM , Naive bayes
+1. KNN, SVM , Naive bayes Classifier
 2. K-mean Clustering
 3. Tokenization, Lemmatization, 
 4. Linear and Multiple Regression
@@ -42,7 +42,57 @@ Solution:
 
  > **Loading the Data**
 
+![Lab1_Q1_1](https://user-images.githubusercontent.com/47010164/54227419-ddb32380-44cd-11e9-9f2f-01bd05a260e3.PNG)
 
+> **Analyzing the Data through Visualization**
+
+![Lab2_Q1_2](https://user-images.githubusercontent.com/47010164/54227487-0509f080-44ce-11e9-8dab-508faa91f79f.PNG)
+
+> **Checking for Missing Values and Replacing it**
+
+
+![Lab2_Q1_3](https://user-images.githubusercontent.com/47010164/54227502-09360e00-44ce-11e9-9957-3910cba62055.PNG)
+
+![Lab2_Q1_4](https://user-images.githubusercontent.com/47010164/54227511-0d622b80-44ce-11e9-8d1a-0d69716a11c0.PNG)
+
+![Lab2_Q1_5](https://user-images.githubusercontent.com/47010164/54227519-12bf7600-44ce-11e9-8d7e-b3a90a48f020.PNG)
+
+
+> ### Exploring the Data for analyzing it
+
+
+![Lab2_Q1_6](https://user-images.githubusercontent.com/47010164/54227992-2a4b2e80-44cf-11e9-9946-123cbc679849.PNG)
+![Lab2_Q1_7](https://user-images.githubusercontent.com/47010164/54228000-2f0fe280-44cf-11e9-9689-88c506f7c250.PNG)
+![Lab1_Q1_8](https://user-images.githubusercontent.com/47010164/54228027-45b63980-44cf-11e9-8dff-dc4a9cb298cc.PNG)
+![Lab2_Q1_9](https://user-images.githubusercontent.com/47010164/54228038-4b138400-44cf-11e9-9be2-3e2426f7b6a2.PNG)
+![Lab2_Q1_10](https://user-images.githubusercontent.com/47010164/54228047-4fd83800-44cf-11e9-8072-6c89356f4ed9.PNG)
+![Lab2_Q1_11](https://user-images.githubusercontent.com/47010164/54228291-dbea5f80-44cf-11e9-921a-d88081bb2565.PNG)
+![Lab2_Q1_12](https://user-images.githubusercontent.com/47010164/54228298-e0af1380-44cf-11e9-98cc-bfb9d3fd429b.PNG)
+![Lab2_Q1_13](https://user-images.githubusercontent.com/47010164/54228308-e3aa0400-44cf-11e9-9f50-7f7529266e44.PNG)
+![Lab2_Q1_14](https://user-images.githubusercontent.com/47010164/54228316-e73d8b00-44cf-11e9-86e2-03f6b721849f.PNG)
+![Lab2_Q1_15](https://user-images.githubusercontent.com/47010164/54228322-ec023f00-44cf-11e9-8f71-28f22d4ac655.PNG)
+![Lab2_Q1_16](https://user-images.githubusercontent.com/47010164/54228331-f02e5c80-44cf-11e9-9cfe-ac29e9cab8bb.PNG)
+![Lab2_Q1_17](https://user-images.githubusercontent.com/47010164/54228357-01776900-44d0-11e9-89b2-9825526c28f9.PNG)
+
+> ### Split The Data for Validation
+
+![Lab2_Q1_18](https://user-images.githubusercontent.com/47010164/54228438-253aaf00-44d0-11e9-9991-6e0c973e7876.PNG)
+
+> ### Evaluating the model using three Classifier
+
+We use three Classifiers that is SVM, Naive Bayes and KNN Classifier to evaluate the model
+
+![Lab1_Q1_19](https://user-images.githubusercontent.com/47010164/54228602-7fd40b00-44d0-11e9-8f3d-42ad897f0527.PNG)
+
+> ### Results
+
+![lab2_Q1_20](https://user-images.githubusercontent.com/47010164/54228453-2e2b8080-44d0-11e9-8b6f-25d86ff1e36f.PNG)
+
+**The KNN Classifier gives the highest accuracy score than other two Classifier.**
+
+
+## QUESTION-2
+***
 
 
 
