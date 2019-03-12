@@ -168,6 +168,10 @@ Write a program in which take an Input file, use the simple approach below to su
 ![Lab2_Q3_4](https://user-images.githubusercontent.com/47010164/54231083-d09a3280-44d5-11e9-8927-189f745580f1.PNG)
 ![Lab2_Q3_5](https://user-images.githubusercontent.com/47010164/54231096-d5f77d00-44d5-11e9-9c20-c5fba0bbad3b.PNG)
 ![Lab2_Q3_6](https://user-images.githubusercontent.com/47010164/54231116-dc85f480-44d5-11e9-8fe6-b53274d486ee.PNG)
+![lab2_rema](https://user-images.githubusercontent.com/47010164/54238309-16f78d80-44e6-11e9-8cc9-b2a7bf5be66b.PNG)
+![la2_rem1](https://user-images.githubusercontent.com/47010164/54238316-1b23ab00-44e6-11e9-8b57-f2a8e882b451.PNG)
+![lab2_rem2](https://user-images.githubusercontent.com/47010164/54238319-1e1e9b80-44e6-11e9-910f-5aed2d3758cc.PNG)
+
 
 
 ## QUESTION-4
