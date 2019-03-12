@@ -30,10 +30,20 @@ The main Objective is to understand and learn the various Machine learning Algor
 3. Tokenization, Lemmatization, 
 4. Linear and Multiple Regression
 
-> ### WORKFLOW
+> ### Workflow
 ***
 
 Question-1
+1. Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features
+*  Perform exploratory data analysis on the data set (like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...) 
+*  Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives better result. 
+
+Solution:
+
+ > **Loading the Data**
+
+
+
 
 
 
