@@ -12,7 +12,7 @@
 
 3.Ronnie Dean Antwiler II, Class Id-1
 
-> **Introduction**
+> ### Introduction
 
 This lab Assignment includes the  Data Analysis, Data Exploration ,Cleaning of the data , Handling the missing values and predicting some results using various Machine Learning Algorithms. The Natural language process has also been used to understand various text analysis concepts.
 
@@ -22,7 +22,7 @@ The Dataset we used in completing the Lab Assignment was:
 2. Wine Quality
 3. Startups Sales and Profit
 
-> **Objective**
+> ### Objective
 
 The main Objective is to understand and learn the various Machine learning Algorithm and NLP concepts using scikit Learn:
 1. KNN, SVM , Naive bayes Classifier
@@ -40,7 +40,7 @@ Question-1
 
 Solution:
 
- > **Loading the Data**
+ > ### Loading the Data
 
 ![Lab1_Q1_1](https://user-images.githubusercontent.com/47010164/54227419-ddb32380-44cd-11e9-9f2f-01bd05a260e3.PNG)
 
@@ -88,11 +88,36 @@ We use three Classifiers that is SVM, Naive Bayes and KNN Classifier to evaluate
 
 ![lab2_Q1_20](https://user-images.githubusercontent.com/47010164/54228453-2e2b8080-44d0-11e9-8b6f-25d86ff1e36f.PNG)
 
-**The KNN Classifier gives the highest accuracy score than other two Classifier.**
+**The SVM Classifier gives the highest accuracy score than other two Classifier.**
 
 
 ## QUESTION-2
 ***
+
+Choose any dataset of your choice. Apply K-means on the dataset and visualize the clusters using matplotlib or seaborn.
+*  Report which K is the best using the elbow method.
+*  Evaluate with silhouette score or other scores relevant for unsupervised approaches (before applying clustering clean the data set with the EDA learned in the class)
+
+**Solution:**
+
+> ### Loading the Data
+
+
+![Lab2_Q2_1](https://user-images.githubusercontent.com/47010164/54229515-6df36780-44d2-11e9-816e-7f683c49bb05.PNG)
+
+![Lab2_Q2_2](https://user-images.githubusercontent.com/47010164/54229527-7186ee80-44d2-11e9-975d-1dfcab65d61a.PNG)
+
+![Lab2_Q2_3](https://user-images.githubusercontent.com/47010164/54229534-751a7580-44d2-11e9-879a-d1778c623c17.PNG)
+> ### Data Exploration
+
+
+![Lab2_Q2_4](https://user-images.githubusercontent.com/47010164/54229540-78156600-44d2-11e9-829f-bceae072c105.PNG)
+![Lab2_Q2_5](https://user-images.githubusercontent.com/47010164/54229550-7ba8ed00-44d2-11e9-9538-09d88e335856.PNG)
+![Lab2_Q2_6](https://user-images.githubusercontent.com/47010164/54229557-7f3c7400-44d2-11e9-91d9-b62172fbde44.PNG)
+
+
+
+
 
 
 
