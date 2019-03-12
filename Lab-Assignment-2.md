@@ -168,6 +168,53 @@ Write a program in which take an Input file, use the simple approach below to su
 ![Lab2_Q3_6](https://user-images.githubusercontent.com/47010164/54231116-dc85f480-44d5-11e9-8fe6-b53274d486ee.PNG)
 
 
+## QUESTION-4
+***
+
+Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
+
+**### Solution:**
+
+> ### Loading the Data
+
+![Lab2_Q4_1](https://user-images.githubusercontent.com/47010164/54231481-9a10e780-44d6-11e9-9ff6-87bc8de346c6.PNG)
+
+
+> ### Exploring the Data
+
+![Lab2_Q4_2](https://user-images.githubusercontent.com/47010164/54231488-9d0bd800-44d6-11e9-8ef4-916a5ae8cbea.PNG)
+
+![Lab2_Q4_3](https://user-images.githubusercontent.com/47010164/54231501-a39a4f80-44d6-11e9-87f7-f079dde9686b.PNG)
+![Lab2_Q4_4](https://user-images.githubusercontent.com/47010164/54231506-a72dd680-44d6-11e9-8e81-1782cf0ca6f8.PNG)
+![Lab2_Q4_5](https://user-images.githubusercontent.com/47010164/54231512-aa28c700-44d6-11e9-9440-fd3a268d7d79.PNG)
+![Lab2_Q4_6](https://user-images.githubusercontent.com/47010164/54231522-adbc4e00-44d6-11e9-9c26-0f7c335cd780.PNG)
+> ### Detecting and Removing Outliers
+
+
+![Lab2_Q4_7](https://user-images.githubusercontent.com/47010164/54231532-b0b73e80-44d6-11e9-8ed1-7fe2d63b72ef.PNG)
+![Lab2_Q4_8](https://user-images.githubusercontent.com/47010164/54231537-b44ac580-44d6-11e9-89f1-fe3aec64cbca.PNG)
+![lab2_Q4_9](https://user-images.githubusercontent.com/47010164/54231553-b90f7980-44d6-11e9-8077-bf64cf708010.PNG)
+![lab2_Q4_10 1](https://user-images.githubusercontent.com/47010164/54231560-bca30080-44d6-11e9-980e-a1b089129c35.PNG)
+![Lab2_Q4_10](https://user-images.githubusercontent.com/47010164/54231576-c4fb3b80-44d6-11e9-961a-944c1339c3ce.PNG)
+> ### Split the Data for Validation
+
+![Lab2_Q4_11](https://user-images.githubusercontent.com/47010164/54231582-c9bfef80-44d6-11e9-8f6c-137d3ab66d91.PNG)
+
+![Lab2_Q4_12](https://user-images.githubusercontent.com/47010164/54232065-ced16e80-44d7-11e9-90c7-a3b08b8cc343.PNG)
+![Lab2_Q4_13](https://user-images.githubusercontent.com/47010164/54232071-d1cc5f00-44d7-11e9-99f9-57ded48afb30.PNG)
+![Lab2_Q4_15](https://user-images.githubusercontent.com/47010164/54232080-d729a980-44d7-11e9-8134-f2d986ba09f6.PNG)
+![Lab2_Q4_16](https://user-images.githubusercontent.com/47010164/54232085-db55c700-44d7-11e9-8bee-5b4de06e5baf.PNG)
+![Lab2_Q4_17](https://user-images.githubusercontent.com/47010164/54232147-004a3a00-44d8-11e9-9472-31cbd2b22828.PNG)
+![lab2_Q4_18](https://user-images.githubusercontent.com/47010164/54232155-04765780-44d8-11e9-8126-8ccc7ffa5aa9.PNG)
+
+
+
+
+
+
+
+
+
 
 
 
