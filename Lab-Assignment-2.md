@@ -112,9 +112,60 @@ Choose any dataset of your choice. Apply K-means on the dataset and visualize th
 
 
 ![Lab2_Q2_4](https://user-images.githubusercontent.com/47010164/54229540-78156600-44d2-11e9-829f-bceae072c105.PNG)
+![Lab2_Q2_19](https://user-images.githubusercontent.com/47010164/54230285-1a821900-44d4-11e9-84d4-caa060c23c29.PNG)
+![Lab2_Q2_20](https://user-images.githubusercontent.com/47010164/54230293-1eae3680-44d4-11e9-92fe-7cb2cc3a2aa8.PNG)
 ![Lab2_Q2_5](https://user-images.githubusercontent.com/47010164/54229550-7ba8ed00-44d2-11e9-9538-09d88e335856.PNG)
 ![Lab2_Q2_6](https://user-images.githubusercontent.com/47010164/54229557-7f3c7400-44d2-11e9-91d9-b62172fbde44.PNG)
+> ### Applying K-mean Clustering model
 
+
+![Lab2_Q2_7](https://user-images.githubusercontent.com/47010164/54230326-2bcb2580-44d4-11e9-8f66-269f6107eb3d.PNG)
+
+> ### Making Clusters of different Values and Calculating Silhoutte Score
+
+
+![Lab2_Q2_8](https://user-images.githubusercontent.com/47010164/54230335-2f5eac80-44d4-11e9-9a44-7db990683d44.PNG)
+![Lab2_Q2_9](https://user-images.githubusercontent.com/47010164/54230342-34236080-44d4-11e9-9ead-34bed0adbb08.PNG)
+![Lab2_Q2_10](https://user-images.githubusercontent.com/47010164/54230348-384f7e00-44d4-11e9-9e61-ae2b48885fbc.PNG)
+![Lab2_Q2_11](https://user-images.githubusercontent.com/47010164/54230354-3c7b9b80-44d4-11e9-9c8c-17d392be5bb7.PNG)
+
+![Lab2_Q2_12](https://user-images.githubusercontent.com/47010164/54230485-81073700-44d4-11e9-93ba-2105d8a19174.PNG)
+![Lab2_Q2_13](https://user-images.githubusercontent.com/47010164/54230502-85335480-44d4-11e9-9870-9c7b2ec6116e.PNG)
+![Lab2_Q2_14](https://user-images.githubusercontent.com/47010164/54230512-8a909f00-44d4-11e9-8cee-f6f1ff8f27c4.PNG)
+![Lab2_Q2_15](https://user-images.githubusercontent.com/47010164/54230521-8ebcbc80-44d4-11e9-88fc-e439c08c4bc4.PNG)
+![Lab2_Q2_16](https://user-images.githubusercontent.com/47010164/54230528-941a0700-44d4-11e9-9e84-4509edaba113.PNG)
+![Lab2_Q2_17](https://user-images.githubusercontent.com/47010164/54230541-9a0fe800-44d4-11e9-9201-c7d4dcbbe21e.PNG)
+> ### Elbow Method Analysis
+
+
+![Lab2_Q2_18](https://user-images.githubusercontent.com/47010164/54230552-9f6d3280-44d4-11e9-92e1-d83113fba586.PNG)
+
+
+## QUESTION-3
+***
+
+Write a program in which take an Input file, use the simple approach below to summarize a text file:Link to input file: https://umkc.box.com/s/7by0f4540cdbdp3pm60h5fxxffefsvrwa.
+* Read the data from a file
+*  Tokenize the text into words and apply lemmatization technique on each word.
+*  Find all the trigrams for the words.
+*  Extract the top 10 of the most repeated trigrams based on their count.
+* Go through the text in the file
+* Find all the sentences with the most repeated tri-gramsg. Extract those sentences and concatenateh. Print the concatenated result
+
+> **Solution**
+
+> ### Read the data from File 
+
+![Lab2_Q3_1](https://user-images.githubusercontent.com/47010164/54231056-c37d4380-44d5-11e9-8829-4c760eeb7187.PNG)
+
+ > ### Tokenizing into words and applying lemmatization
+
+![Lab2_Q3_2](https://user-images.githubusercontent.com/47010164/54231068-c841f780-44d5-11e9-9d1e-cdb8f71e87cb.PNG)
+![Lab2_Q3_3](https://user-images.githubusercontent.com/47010164/54231071-cbd57e80-44d5-11e9-9986-5f7016bdb0ab.PNG)
+> ### Finding Trigrams
+![Lab2_Q3_4](https://user-images.githubusercontent.com/47010164/54231083-d09a3280-44d5-11e9-8927-189f745580f1.PNG)
+![Lab2_Q3_5](https://user-images.githubusercontent.com/47010164/54231096-d5f77d00-44d5-11e9-9c20-c5fba0bbad3b.PNG)
+![Lab2_Q3_6](https://user-images.githubusercontent.com/47010164/54231116-dc85f480-44d5-11e9-8fe6-b53274d486ee.PNG)
 
 
 
