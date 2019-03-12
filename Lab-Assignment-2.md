@@ -27,7 +27,7 @@ The Dataset we used in completing the Lab Assignment was:
 The main Objective is to understand and learn the various Machine learning Algorithm and NLP concepts using scikit Learn:
 1. KNN, SVM , Naive bayes Classifier
 2. K-mean Clustering
-3. Tokenization, Lemmatization, 
+3. Tokenization, Lemmatization,Trigrams
 4. Linear and Multiple Regression
 
 > ### Workflow
