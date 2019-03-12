@@ -33,22 +33,24 @@ The main Objective is to understand and learn the various Machine learning Algor
 > ### Workflow
 ***
 
-Question-1
+## Question-1
+***
+
 1. Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features
 *  Perform exploratory data analysis on the data set (like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...) 
 *  Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives better result. 
 
-Solution:
+**Solution:**
 
  > ### Loading the Data
 
 ![Lab1_Q1_1](https://user-images.githubusercontent.com/47010164/54227419-ddb32380-44cd-11e9-9f2f-01bd05a260e3.PNG)
 
-> **Analyzing the Data through Visualization**
+> ### Analyzing the Data through Visualization
 
 ![Lab2_Q1_2](https://user-images.githubusercontent.com/47010164/54227487-0509f080-44ce-11e9-8dab-508faa91f79f.PNG)
 
-> **Checking for Missing Values and Replacing it**
+> ### Checking for Missing Values and Replacing it
 
 
 ![Lab2_Q1_3](https://user-images.githubusercontent.com/47010164/54227502-09360e00-44ce-11e9-9957-3910cba62055.PNG)
